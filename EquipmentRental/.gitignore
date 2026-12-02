@@ -1,0 +1,18 @@
+
+# Java compiled files
+*.class
+
+# Build output
+target/
+
+# Eclipse settings
+.settings/
+.classpath
+.project
+
+# Local environment files
+.env
+.env.*
+
+# IDE files
+*.log
